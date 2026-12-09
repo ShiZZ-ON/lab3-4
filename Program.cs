@@ -1,4 +1,5 @@
-﻿try
+//11 вариант средний
+try
 {
     double start = -Math.PI / 2;
     double end = Math.PI;
